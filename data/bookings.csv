@@ -1,0 +1,25 @@
+parcel_id,booking_date,customer,customer_type,origin,destination,weight_kg,service
+VPS1001,2026-11-02,Anbu Stores,Business,Tiruchirappalli,Thanjavur,2.5,Standard
+VPS1002,2026-11-02,Anbu Stores,Business,Tiruchirappalli,Karur,12,Express
+VPS1003,2026-11-03,  Anbu   Stores ,business,Trichy,Dindigul,5,standard
+VPS1004,2026-11-03,Meena Textiles,Business,Tiruchirappalli,Kumbakonam,8.2,Expres
+VPS1005,2026-11-04,Meena Textiles,Business,Tiruchirappalli,Namakkal,,Standard
+VPS1006,2026-11-04,Ravi Mobiles,Retail,Tiruchirappalli,Pudukkottai,0.8,Economy
+VPS1002,2026-11-05,Anbu Stores,Business,Tiruchirappalli,Karur,12,Express
+VPS1007,2026-11-05,Kannan Hardware,Business,Musiri,Ariyalur,22 kg,Economy
+VPS1008,2026-11-06,Kannan Hardware,Business,Perambalur,Lalgudi,6.5,Overnight
+VPS1009,2026-11-07,Meena Textiles,Business,Thanjavur,Tiruchirappalli,15,EXPRESS
+VPS1010,2026-11-08,Geetha Bakery,Retail,Karur,Namakkal,1.2,Std
+VPS1011,2026-11-09,Anbu Stores,Business,Tiruchirappalli,Chennai,4,Standard
+VPS1012,2026-11-10,Kannan Hardware,Business,Tiruchirappalli,Thuraiyur,-3,Standard
+,2026-11-11,Anbu Stores,Business,Tiruchirappalli,Karur,2,Standard
+VPS1013,2026-11-12,Meena Textiles,Business,Tanjore,Kumbakonam,9.9,Economy
+VPS1022,2026-11-14,Anbu Stores,Business,Thanjavur,Thanjavur,2,Standard
+VPS1014,2026-11-15,Anbu Stores,Business,Dindigul,Tiruchirappalli,20,Express
+VPS1015,2026-13-01,Anbu Stores,Business,Tiruchirappalli,Karur,3,Standard
+VPS1016,2026-11-18,Kannan Hardware,Business,Tiruchirappalli,Lalgudi,abc,Standard
+VPS1017,2026-11-20,Kannan Hardware,Business,Pudukkottai,Thanjavur,7,Standard
+VPS1018,2026-11-22,Ravi Mobiles,Retail,Tiruchirappalli,Musiri,0.3,Express
+vps1019,2026-11-25,Meena Textiles,Business,Karur,Dindigul,40,Standard
+VPS1020,2026-11-28,Kannan Hardware,Business,Ariyalur,Perambalur,11,Economy
+VPS1021,2026-12-01,Anbu Stores,Business,Tiruchirappalli,Thanjavur,3,Express
