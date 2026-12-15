@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Vaigai Parcel Service (VPS)
 
 Small Python tool for a courier company based in Tiruchirappalli. It cleans
@@ -74,3 +75,6 @@ weight above the service limit.
 The towns, distances, prices and discount tiers above are the values used in this
 repository. Change the constants in `models.py` / `billing.py` and the data
 files if your requirements differ; the tests will tell you what to update.
+=======
+# jrba-programmer-421623104044
+>>>>>>> 1cff5bf8a02e2ef1e437798f16e196a956e8afb4
